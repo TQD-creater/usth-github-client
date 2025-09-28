@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Ignore accidental git config files
+git config --global user.email
+git config --global user.email.pub
